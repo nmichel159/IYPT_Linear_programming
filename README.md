@@ -89,4 +89,3 @@ Double-click the `.exe` file. No Python installation or library setup is require
   * `predrozvrh/` → intermediate schedule states
   * `rozvrh/` → final schedules
 Chceš, aby som ju pripravil aj takto?
-```
